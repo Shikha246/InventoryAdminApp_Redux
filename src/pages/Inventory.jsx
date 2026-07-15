@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { fetchStorageItems } from "../redux/actions/InventoryActions";
+import { fetchStorageItems } from "../redux/actions/InventoryActions.js";
 
 function Inventory() {
   const dispatch = useDispatch();

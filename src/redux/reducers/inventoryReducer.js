@@ -11,7 +11,7 @@ import {
   FETCH_DISPATCHED_REQUEST,
   FETCH_DISPATCHED_SUCCESS,
   FETCH_DISPATCHED_FAIL,
-} from "../actions/.js";
+} from "../actions/InventoryActions.js";
 
 const initialState = {
   storageItems: [],
