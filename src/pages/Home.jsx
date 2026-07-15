@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { addToStore, removeFromStore } from "../redux/actions/inventoryActions";
+import { addToStore, removeFromStore } from "../redux/actions/InventoryActions";
 
 function Home() {
   const dispatch = useDispatch();

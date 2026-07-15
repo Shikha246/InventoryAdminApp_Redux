@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { fetchDispatchedItems } from "../redux/actions/inventoryActions";
+import { fetchDispatchedItems } from "../redux/actions/";
 
 function RemovedItems() {
   const dispatch = useDispatch();

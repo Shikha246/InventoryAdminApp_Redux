@@ -3,7 +3,7 @@ import { useDispatch, useSelector } from "react-redux";
 import {
   fetchStorageItems,
   fetchDispatchedItems,
-} from "../redux/actions/inventoryActions";
+} from "../redux/actions/InventoryActions";
 
 function RemainingItems() {
   const dispatch = useDispatch();
